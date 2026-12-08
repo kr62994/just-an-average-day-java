@@ -7,9 +7,14 @@ public class App {
     public static void main(String[] args) {
         int[] nums = {42, 67, 21, 70};
         ForLoopStatistics forLoop = new ForLoopStatistics();
+        StreamStatistics stream = new StreamStatistics();
 
         System.out.printf("For loop -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n",
                 forLoop.minimumUsingForLoop(nums), forLoop.maximumUsingForLoop(nums),
                 forLoop.sumUsingForLoop(nums), forLoop.averageUsingForLoop(nums));
+
+        System.out.printf("Stream -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n",
+                stream.minimumUsingStream(nums), stream.maximumUsingStream(nums),
+                stream.sumUsingStream(nums), stream.averageUsingStream(nums));
     }
 }

@@ -5,6 +5,11 @@ package org.example;
 
 public class App {
     public static void main(String[] args) {
+        int[] nums = {42, 67, 21, 70};
+        ForLoopStatistics forLoop = new ForLoopStatistics();
 
+        System.out.printf("For loop -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n",
+                forLoop.minimumUsingForLoop(nums), forLoop.maximumUsingForLoop(nums),
+                forLoop.sumUsingForLoop(nums), forLoop.averageUsingForLoop(nums));
     }
 }

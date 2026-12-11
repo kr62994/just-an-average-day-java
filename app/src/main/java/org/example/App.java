@@ -3,18 +3,28 @@
  */
 package org.example;
 
+import java.util.Arrays;
+
 public class App {
     public static void main(String[] args) {
-        int[] nums = {42, 67, 21, 70};
+        int[] nums = {1,2,3,4,5,6,7,8,9,10};
         ForLoopStatistics forLoop = new ForLoopStatistics();
         StreamStatistics stream = new StreamStatistics();
+        StreamArrayOperations operations = new StreamArrayOperations();
+
+        System.out.printf("%nInput: %s%n%n", Arrays.toString(nums));
 
         System.out.printf("For loop -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n",
                 forLoop.minimumUsingForLoop(nums), forLoop.maximumUsingForLoop(nums),
                 forLoop.sumUsingForLoop(nums), forLoop.averageUsingForLoop(nums));
 
-        System.out.printf("Stream -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n",
+        System.out.printf("Stream -> Minimum: %d, Maximum: %d, Sum: %d, Average: %d%n%n%n",
                 stream.minimumUsingStream(nums), stream.maximumUsingStream(nums),
                 stream.sumUsingStream(nums), stream.averageUsingStream(nums));
+
+        System.out.printf("Evens only: %s%n", Arrays.toString(operations.evensOnly(nums)));
+        System.out.printf("Odds only: %s%n", Arrays.toString(operations.oddsOnly(nums)));
+        System.out.printf("Add five: %s%n", Arrays.toString(operations.addFive(nums)));
+        System.out.printf("Squared: %s%n", Arrays.toString(operations.squareNumbers(nums)));
     }
 }
